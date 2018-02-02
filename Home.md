@@ -8,7 +8,7 @@
 ## Supported OS
 
 ### Linux:
--Ubuntu
+-Ubuntu 16
 
 ### Windows:
 -_coming soon_

@@ -113,7 +113,7 @@ int main()
 ```
 #### Remember:
 - to replace the parameter in **avapi_connection->set_ApiKey("Your Alpha Vantage API Key !!!!")** , with your Alpha Vantage API key (to claim it see above).
-- the library folder (Avapi/) has to be inside the AvapiExample, if you want to change the Avapi position you need to change the these 2 lines in the code:
+- the library folder (Avapi/) has to be inside the AvapiExample, if you want to change the Avapi position you need to change these 2 lines in the code:
 ```
 #include "DifferentAvapiPath/AvapiConnection.hpp"
 #include "DifferentAvapiPath/TIME_SERIES/TIME_SERIES_DAILY.hpp" 

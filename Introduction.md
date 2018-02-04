@@ -1,5 +1,7 @@
 This library acts as a C++ Wrapper of Alpha Vantage REST API. You can find the official documentation of the REST API [here](https://www.alphavantage.co/documentation/).
 
+This software uses jsmn library to parser the JSON format (https://github.com/zserge/jsmn) - see the licence in Avapi/jsmn/LICENCE. Furthermore to develop we have used the APIs curl (https://curl.haxx.se), using GnuTLS for the SSL/TLS support - see the licence in Avapi/curl/LICENCE.
+
 Alpha Vantage APIs are grouped into five categories:
 1. Time Series Data
 2. Foreign Exchange (FX)

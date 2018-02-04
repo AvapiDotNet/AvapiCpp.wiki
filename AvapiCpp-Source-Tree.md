@@ -21,20 +21,26 @@ It is the Example folder and it is so organise:
 
 ### To build and run the Examples:
 
-#### 1. Copy the Lib Folder (Avapi/) in AvapiExample/ :
+### 1. Set your Alpha Vantage API Key in AvapiExample/
+```
+$ sed -i 's#Your Alpha Vantage API Key !!!!#<YourKEY>#g' ./*.cpp
+```
+you need to replace **\<YourKEY\>** with your Alpha Vantage API Key. 
+
+#### 2. Copy the Lib Folder (Avapi/) in AvapiExample/ :
 ```
 $ cp -r Avapi /home/abcd/AvapiExample
 ```
 
-#### 2. Get run make in AvapiExample/: 
+#### 3. Get run make in AvapiExample/: 
 ```
 $ cd /home/abcd/AvapiExample
 $ make all
 ```
 
-#### 3. Configure the path library and run your example: 
+#### 4. Configure the path library and run your example: 
 ```
-$ export LD_LIBRARY_PATH=<LIB_PATH>:
+$ export LD_LIBRARY_PATH=<LIB_PATH>:$LD_LIBRARY_PATH
 $ ./DEMA_Example.cpp
 ```
 you need to replace **<LIB_PATH>** with the Avapi path, in our example is: _/home/abcd/AvapiExample/Avapi/_. 
